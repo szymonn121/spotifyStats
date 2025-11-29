@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "stats-fm",
+    "slug": "stats-fm",
+    "scheme": "statsfm",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "web": {
+      "bundler": "metro",
+      "favicon": ""
+    }
+  }
+}
